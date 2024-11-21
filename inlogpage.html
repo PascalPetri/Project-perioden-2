@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inloggen</title>
+    <link rel="stylesheet" href="Loginpage.css">
+</head>
+<body>
+    <div class="custom-login-container">
+        <h1 class="custom-login-title">Inloggen</h1>
+        <form id="loginForm">
+            <div class="custom-form-group">
+                <label class="custom-label" for="username">Gebruikersnaam</label>
+                <input class="custom-input" type="text" id="username" placeholder="Vul hier uw Gebruikersnaam in!" name="username" required>
+            </div>
+            <div class="custom-form-group">
+                <label class="custom-label" for="password">Wachtwoord</label>
+                <input class="custom-input" type="password" id="password" placeholder="Vul hier uw Wachtwoord in!"name="password" required>
+            </div><br>
+            <button class="custom-button" type="submit">Inloggen</button>
+            <p id="error" class="custom-error-message"></p>
+        </form>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

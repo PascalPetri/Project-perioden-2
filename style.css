@@ -1,0 +1,194 @@
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('bank_background.png'); /* Add your PNG image here */
+    background-size: cover; /* Ensure the background image covers the entire screen */
+    background-position: center; /* Center the image */
+    background-attachment: fixed; /* Keep the background fixed while scrolling */
+  }
+  
+  /* Header-styling */
+  .header {
+    background-color: #f4f7f3; /* Lichte groene achtergrondkleur */
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0 0 20px 20px; /* Alleen de onderste hoeken rond maken */
+}
+  .header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #215d31; /* Donkergroene kleur */
+  }
+  
+  /* Navigatie knoppen */
+  .nav-buttons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .nav-buttons button {
+    background-color: #215d31; /* Donkergroene achtergrondkleur */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .nav-buttons button:hover {
+    background-color: #183f23; /* Iets donkerder groen bij hover */
+  }
+  
+  /* Icon-styling */
+  .icons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .icons div {
+    background-color: rgb(255, 255, 255); /* Donkergroene kleur */
+    width: 40px;
+    height: 40px;
+  }
+
+  .info-section {
+    background-color: #f3c794;
+    color: #000;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 30px auto; /* Adjust this to control the spacing around */
+    margin-top: 17px; /* Add this line to move the section upwards */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+  
+  .info-section h2 {
+    margin: 0;
+    font-size: 1.rem;
+  }
+
+  .section {
+    border: 2px solid #ccc;
+    border-radius: 15px; /* Maakt de hoeken rond */
+    padding: 13px;
+    width: 600px;
+    margin: 20px auto; /* Houdt de marge aan de zijkanten gecentreerd */
+    margin-top: -10px; /* Verplaatst de sectie iets naar boven */
+    background-color: #f9f9f9; /* Achtergrondkleur */
+}
+
+.section h2 {
+    margin-top: 0;
+}
+.section hr {
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+  /* Footer styling */
+  .footer {
+    background-color: white; /* Lichtgrijze achtergrond */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 7px 0;
+    border-radius:  20px 20px 0 0; /* Alleen de onderste hoeken rond maken */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Subtiele schaduw */
+    position: fixed; /* Vaste positie op het scherm */
+    bottom: 0; /* Plaatst de footer aan de onderkant van het scherm */
+    left: 50%; /* Zorgt ervoor dat de footer gecentreerd blijft */
+    transform: translateX(-50%); /* Corrigeert de positie naar het midden */
+    max-width: 1600px; /* Maximale breedte instellen */
+    width: 100%; /* Breedte van de footer */
+    z-index: 100; /* Zorgt ervoor dat de footer boven andere elementen blijft */
+  }
+  
+  /* Footer item */
+  .footer-item {
+    text-align: center;
+  }
+  
+  .footer-item .icon {
+    background-color: #f9fcf8; /* Groene vierkante icon */
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 10px;
+    border-radius: 5px; /* Iets afgeronde hoeken voor de icon */
+  }
+  
+  .footer-item p {
+    margin: 0;
+    font-size: 1rem;
+    color: #000; /* Zwarte tekst */
+  }
+
+  /* Stijl de pijltjes */
+.arrow {
+  font-size: 2rem;  /* Groter pijltje */
+  color: #215d31;  /* Donkergroen voor het pijltje */
+  margin-left: 10px;  /* Ruimte tussen tekst en pijltje */
+  margin-right: 0; /* Verwijder onnodige ruimte aan de rechterkant */
+}
+
+/* Optioneel, maak de koppen vetgedrukt */
+.heading {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  justify-content: space-between; /* Zorgt ervoor dat de tekst en pijltje aan weerszijden van de container komen */
+  width: 100%; /* Zorgt ervoor dat de heading de volledige breedte van de container benut */
+}
+
+  
+.dashboard-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.balance-section h2 {
+  margin: 15px 0;
+  font-size: 1.5rem;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: red;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  width: 100%;
+  font-size: 16px;
+}
