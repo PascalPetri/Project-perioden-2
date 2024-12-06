@@ -5,55 +5,91 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Overzicht</title>
     <link rel="stylesheet" href="style.css">
-</head>  
-    <body>
-      <header class="header">
+</head>
+<body>
+    <header class="header">
         <h1>Overzicht</h1>
         <div class="nav-buttons">
           <button id="overboekenButton">Overboeken</button>
-          <button>Betaalverzoek</button>
+            <button>Betaalverzoek</button>
         </div>
         <div class="icons">
-          <div><img src="qrv2.png" alt="" height="40px" width="40px"></div>
-          <div><img src="tandwiel.png" alt="" height="40px" width="40px"></div>
-      </header>
+            <div><img src="qrv2.png" alt="" height="40px" width="40px"></div>
+            <div><img src="tandwiel.png" alt="" height="40px" width="40px"></div>
+        </div>
+    </header>
 
-      <section class="info-section">
+    <section class="info-section">
         <h2>Informatie berichten</h2>
-        <p>Let op:
-         Deel je inloggegevens nooit met anderen. Wij vragen je nooit om je gebruikersnaam of wachtwoord. Bescherm je account door alleen via de officiële website in te loggen.
-        </p>
-      </section>
+        <p>Let op: Deel je inloggegevens nooit met anderen. Wij vragen je nooit om je gebruikersnaam of wachtwoord. Bescherm je account door alleen via de officiële website in te loggen.</p>
+    </section>
 
-       <div class="section">
-        <h2 class="heading">Rekening <span class="arrow">></span></h2>
-        <p id="rekeningSaldo">$100</p>
-        <hr>
+    <div class="dashboard">
+        <div class="section2">
+            <!-- Rekening 1 -->
+            <h2 class="heading">Rekening <span class="arrow" onclick="toggleVisibility('rekeningSaldo')">></span></h2>
+            <div class="rekening-info">
+                <p id="rekeningSaldo" class="saldo">$2000</p>
+                <p id="rekeningNummer" class="rekeningNummer">Bankrekeningnummer: NL12BANK0123456789</p>
+            </div>
+            <hr>
+
+            <!-- Spaarrekening -->
+            <h2 class="heading">Spaarrekening <span class="arrow" onclick="toggleVisibility('spaarrekeningSaldo')">></span></h2>
+            <div class="rekening-info">
+                <p id="spaarrekeningSaldo" class="saldo">€5000</p>
+                <p id="spaarrekeningNummer" class="rekeningNummer">Bankrekeningnummer: NL12BANK9876543210</p>
+            </div>
+            <hr>
+
+            <!-- Overboek Formulier -->
+            <div id="overboekenForm" style="display: none;">
+                <label for="fromAccount">Van Rekening:</label>
+                <select id="fromAccount">
+                    <option value="rekeningSaldo">Rekening</option>
+                    <option value="spaarrekeningSaldo">Spaarrekening</option>
+                </select>
+                <br>
+                <label for="toAccount">Naar Rekening:</label>
+                <select id="toAccount">
+                    <option value="spaarrekeningSaldo">Spaarrekening</option>
+                    <option value="rekeningSaldo">Rekening</option>
+                </select>
+                <br>
+                <label for="amount">Bedrag:</label>
+                <input type="number" id="amount" placeholder="Voer bedrag in" min="1" />
+                <br>
+                <button onclick="overboeken()">Overboeken</button>
+            </div>
+            <hr>
+
+            <!-- Lijst van nieuw gemaakte rekeningen -->
+            <div id="rekeningLijst"></div>
     
-        <h2 class="heading">Spaarrekening <span class="arrow">></span></h2>
-        <p id="spaarrekeningSaldo">10.000</p>
-        <hr>
-    
-        <h2 class="heading">Betaalverzoeken <span class="arrow">></span></h2>
-        <p>Hier komt informatie over je betaalverzoeken.</p>
-        <hr>
+            <!-- Button to create a new rekening -->
+            <button id="createRekeningButton" class="create-rekening-btn" onclick="createNewRekening()">Nieuwe Rekening Aanmaken</button>
+            <hr>
+        </div>
     </div>
-    
-    </body>
+
     <footer class="footer">
         <div class="footer-item">
-          <div class="icon"> <img src="home.png" alt="" height="35px" width="35px"></div>
-          <p>home</p>
+            <a href="index.html">
+                <div class="icon">
+                    <img src="home.png" alt="Home" height="35px" width="35px">
+                </div>
+                <p>Home</p>
+            </a>
         </div>
         <div class="footer-item">
-          <div class="icon"><img src="zelf regelen.jpg" alt="" height="40px" width="40px"></div>
-          <p>zelf regelen</p>
+            <div class="icon"><img src="zelf regelen.jpg" alt="" height="40px" width="40px"></div>
+            <p>zelf regelen</p>
         </div>
         <div class="footer-item">
-          <div class="icon"><img src="telefoon.png" alt="" height="40px" width="40px"></div>
-          <p>Contact</p>
+            <div class="icon"><img src="telefoon.png" alt="" height="40px" width="40px"></div>
+            <p>Contact</p>
         </div>
-      </footer>
+    </footer>
     <script src="app.js"></script>
-</body>
+    </body>
 </html>

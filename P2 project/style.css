@@ -89,23 +89,23 @@ body {
     margin: 10px 0;
     border: 1px solid #ccc;
 }
-  /* Footer styling */
-  .footer {
-    background-color: white; /* Lichtgrijze achtergrond */
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 7px 0;
-    border-radius:  20px 20px 0 0; /* Alleen de onderste hoeken rond maken */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Subtiele schaduw */
-    position: fixed; /* Vaste positie op het scherm */
-    bottom: 0; /* Plaatst de footer aan de onderkant van het scherm */
-    left: 50%; /* Zorgt ervoor dat de footer gecentreerd blijft */
-    transform: translateX(-50%); /* Corrigeert de positie naar het midden */
-    max-width: 1600px; /* Maximale breedte instellen */
-    width: 100%; /* Breedte van de footer */
-    z-index: 100; /* Zorgt ervoor dat de footer boven andere elementen blijft */
-  }
+.footer {
+  background-color: white; /* Lichtgrijze achtergrond */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 7px 0;
+  border-radius: 20px 20px 0 0; /* Alleen de onderste hoeken rond maken */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Subtiele schaduw */
+  position: relative; /* Wijzig naar relative om de footer mee te laten scrollen */
+  bottom: 0; /* Dit heeft geen effect meer met position: relative */
+  left: 50%; /* Zorgt ervoor dat de footer gecentreerd blijft */
+  transform: translateX(-50%); /* Corrigeert de positie naar het midden */
+  max-width: 1600px; /* Maximale breedte instellen */
+  width: 100%; /* Breedte van de footer */
+  z-index: 100; /* Zorgt ervoor dat de footer boven andere elementen blijft */
+}
+
   
   /* Footer item */
   .footer-item {
@@ -191,4 +191,123 @@ input {
   border: 1px solid #ddd;
   width: 100%;
   font-size: 16px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section2 {
+  margin-bottom: 20px;
+}
+
+.arrow {
+  font-size: 1.5em;
+  color: darkgreen;
+  cursor: pointer;
+  margin-left: 20px; /* Ruimte tussen tekst en pijl */
+  transition: color 0.2s;
+  transform: translateY(40px); /* Verschuift de pijl 5px naar beneden */
+}
+
+.heading {
+  display: flex; /* Flexbox voor uitlijning */
+  align-items: center; /* Centreert de tekst en pijl verticaal */
+  justify-content: space-between; /* Plaatst de pijl rechts */
+}
+.arrow:hover {
+  color: green;
+}
+
+
+.saldo {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: green;
+}
+
+.rekeningNummer {
+  font-size: 1.1em;
+  color: gray;
+  margin-top: 5px;
+}
+
+hr {
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.hidden {
+  display: none;
+}
+
+.info {
+  color: #555;
+  font-size: 1.1em;
+}
+
+/* Button Styling */
+.create-rekening-btn {
+  background-color: darkgreen; /* Blue background */
+  color: white; /* White text */
+  border: none;
+  padding: 10px 20px;
+  font-size: 1 em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 20px;
+}
+
+.create-rekening-btn:hover {
+  background-color: darkgreen; /* Darker blue on hover */
+}
+
+a {
+  text-decoration: none; /* Verwijdert de onderstreping van de link */
+  color: black; /* Verandert de tekstkleur naar zwart */
+}
+
+a:hover {
+  color: #007bff; /* Verandert de kleur bij hover */
+}
+
+/* Algemene instellingen voor info-sectionv2-secties */
+.info-sectionv2 {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  overflow: hidden;
+  background-color: #f3c794; /* Achtergrondkleur sectie */
+  color: #000;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Schaduw om de sectie te laten opvallen */
+  opacity: 0;
+  transform: translateX(-100%); /* Begin buiten beeld (links) */
+  transition: opacity 1s ease-in-out, transform 1s ease-in-out; /* Animaties voor schuiven en zichtbaar worden */
+}
+
+/* Actieve sectie die zichtbaar wordt */
+.info-sectionv2.active {
+  opacity: 1;
+  transform: translateX(0); /* Schuift naar binnen */
+}
+
+.info-sectionv2 h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.info-sectionv2 p {
+  font-size: 1.1rem;
+  line-height: 1.5;
 }
