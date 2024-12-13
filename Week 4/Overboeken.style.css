@@ -1,0 +1,380 @@
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('bank_background.png'); /* Add your PNG image here */
+    background-size: cover; /* Ensure the background image covers the entire screen */
+    background-position: center; /* Center the image */
+    background-attachment: fixed; /* Keep the background fixed while scrolling */
+  }
+  
+  /* Header-styling */
+  .header {
+    background-color: #f4f7f3; /* Lichte groene achtergrondkleur */
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0 0 20px 20px; /* Alleen de onderste hoeken rond maken */
+}
+  .header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #215d31; /* Donkergroene kleur */
+  }
+  
+  /* Navigatie knoppen */
+  .nav-buttons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .nav-buttons button {
+    background-color: #215d31; /* Donkergroene achtergrondkleur */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .nav-buttons button:hover {
+    background-color: #183f23; /* Iets donkerder groen bij hover */
+  }
+  
+  /* Icon-styling */
+  .icons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .icons div {
+    background-color: rgb(255, 255, 255); /* Donkergroene kleur */
+    width: 40px;
+    height: 40px;
+  }
+
+  .info-section {
+    background-color: #f3c794;
+    color: #000;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 30px auto; /* Adjust this to control the spacing around */
+    margin-top: 17px; /* Add this line to move the section upwards */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+  
+  .info-section h2 {
+    margin: 0;
+    font-size: 1.rem;
+  }
+
+  .section {
+    border: 2px solid #ccc;
+    border-radius: 15px; /* Maakt de hoeken rond */
+    padding: 13px;
+    width: 600px;
+    margin: 20px auto; /* Houdt de marge aan de zijkanten gecentreerd */
+    margin-top: -10px; /* Verplaatst de sectie iets naar boven */
+    background-color: #f9f9f9; /* Achtergrondkleur */
+}
+
+.section h2 {
+    margin-top: 0;
+}
+.section hr {
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+.footer {
+    background-color: white; /* Witte achtergrondkleur */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0; /* Ruimte in de footer */
+    border-radius: 20px 20px 0 0; /* Alleen de bovenste hoeken afronden */
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.2); /* Schaduw boven de footer */
+    position: fixed; /* Zet de footer vast op de pagina */
+    bottom: 0; /* Plaats de footer aan de onderkant van het scherm */
+    left: 0; /* Zorg ervoor dat de footer aan de linkerkant begint */
+    width: 100%; /* Zorg ervoor dat de footer de volledige breedte gebruikt */
+    max-width: 1600px; /* Maximale breedte voor brede schermen */
+    margin: 0 auto; /* Centreer de footer horizontaal */
+    z-index: 100; /* Laat de footer boven andere elementen zien */
+  }
+  
+  
+  /* Footer item */
+  .footer-item {
+    text-align: center;
+  }
+  
+  .footer-item .icon {
+    background-color: #f9fcf8; /* Groene vierkante icon */
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 10px;
+    border-radius: 5px; /* Iets afgeronde hoeken voor de icon */
+  }
+  
+  .footer-item p {
+    margin: 0;
+    font-size: 1rem;
+    color: #000; /* Zwarte tekst */
+  }
+
+  /* Stijl de pijltjes */
+.arrow {
+  font-size: 2rem;  /* Groter pijltje */
+  color: #215d31;  /* Donkergroen voor het pijltje */
+  margin-left: 10px;  /* Ruimte tussen tekst en pijltje */
+  margin-right: 0; /* Verwijder onnodige ruimte aan de rechterkant */
+}
+
+/* Optioneel, maak de koppen vetgedrukt */
+.heading {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  justify-content: space-between; /* Zorgt ervoor dat de tekst en pijltje aan weerszijden van de container komen */
+  width: 100%; /* Zorgt ervoor dat de heading de volledige breedte van de container benut */
+}
+
+  
+.dashboard-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.balance-section h2 {
+  margin: 15px 0;
+  font-size: 1.5rem;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: red;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  width: 100%;
+  font-size: 16px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section2 {
+  margin-bottom: 20px;
+}
+
+.arrow {
+  font-size: 1.5em;
+  color: darkgreen;
+  cursor: pointer;
+  margin-left: 20px; /* Ruimte tussen tekst en pijl */
+  transition: color 0.2s;
+  transform: translateY(40px); /* Verschuift de pijl 5px naar beneden */
+}
+
+.heading {
+  display: flex; /* Flexbox voor uitlijning */
+  align-items: center; /* Centreert de tekst en pijl verticaal */
+  justify-content: space-between; /* Plaatst de pijl rechts */
+}
+.arrow:hover {
+  color: green;
+}
+
+
+.saldo {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: green;
+}
+
+.rekeningNummer {
+  font-size: 1.1em;
+  color: gray;
+  margin-top: 5px;
+}
+
+hr {
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.hidden {
+  display: none;
+}
+
+.info {
+  color: #555;
+  font-size: 1.1em;
+}
+
+/* Button Styling */
+.create-rekening-btn {
+  background-color: darkgreen; /* Blue background */
+  color: white; /* White text */
+  border: none;
+  padding: 10px 20px;
+  font-size: 1 em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 20px;
+}
+
+.create-rekening-btn:hover {
+  background-color: darkgreen; /* Darker blue on hover */
+}
+
+a {
+  text-decoration: none; /* Verwijdert de onderstreping van de link */
+  color: black; /* Verandert de tekstkleur naar zwart */
+}
+
+a:hover {
+  color: #007bff; /* Verandert de kleur bij hover */
+}
+
+/* Algemene instellingen voor info-sectionv2-secties */
+.info-sectionv2 {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  overflow: hidden;
+  background-color: #f3c794; /* Achtergrondkleur sectie */
+  color: #000;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Schaduw om de sectie te laten opvallen */
+  opacity: 0;
+  transform: translateX(-100%); /* Begin buiten beeld (links) */
+  transition: opacity 1s ease-in-out, transform 1s ease-in-out; /* Animaties voor schuiven en zichtbaar worden */
+}
+
+/* Actieve sectie die zichtbaar wordt */
+.info-sectionv2.active {
+  opacity: 1;
+  transform: translateX(0); /* Schuift naar binnen */
+}
+
+.info-sectionv2 h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.info-sectionv2 p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Container styling */
+.container {
+    width: 600px;
+    background-color: #ffffff; /* Witte achtergrond */
+    border: 1px solid #ddd;
+    border-radius: 10px; /* Ronde hoeken */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtiele schaduw */
+    padding: 20px;
+    margin-left: 400px;
+  }
+  
+  /* Header styling */
+  h1 {
+    text-align: center;
+    color: #214902; /* Blauw voor de titel */
+    margin-bottom: 20px;
+    font-size: 30px;
+  }
+  
+  /* Label styling */
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333; /* Donkere tekstkleur */
+  }
+  
+  /* Select dropdown styling */
+  select,
+  input[type="number"] {
+    width: 100%; /* Zorg dat ze volledig de breedte gebruiken */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc; /* Lichtgrijze rand */
+    border-radius: 5px; /* Ronde hoeken */
+    box-sizing: border-box; /* Houd rekening met padding voor breedte */
+    font-size: 16px;
+    background-color: #f9f9f9; /* Zachte achtergrondkleur */
+  }
+  
+  /* Knop styling */
+  button {
+    width: 100%; /* Knop vult de breedte */
+    background-color: #024013; /* Blauw */
+    color: white; /* Witte tekst */
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Mooie overgang voor hover */
+  }
+  
+  /* Hover-effect voor knop */
+  button:hover {
+    background-color: #3f6b02; /* Donkerder blauw */
+  }
+  
+  /* Succesbericht styling */
+  .success-message {
+    color: green; /* Groene kleur voor succesbericht */
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+    display: none; /* Standaard verborgen */
+  }
