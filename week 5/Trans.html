@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overzicht</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Overzicht</h1>
+        <div class="nav-buttons">
+            <button id="overboekenButton">Overboeken</button>
+            <button>Transcaties</button>
+        </div>
+        <div class="icons">
+            <div><img src="qrv2.png" alt="" height="40px" width="40px"></div>
+            <div><img src="tandwiel.png" alt="" height="40px" width="40px"></div>
+        </div>
+    </header>
+
+    <div class="filters">
+        <label for="filterDate">Filter op datum:</label>
+        <input type="date" id="filterDate" class="filter-select">
+
+        <label for="filterType">Filter op type:</label>
+        <select id="filterType" class="filter-select">
+            <option value="all">Alle</option>
+            <option value="inkomend">Inkomend</option>
+            <option value="uitgaand">Uitgaand</option>
+        </select>
+        
+        <button onclick="filterTransactions()">Filteren</button>
+    </div>
+
+    <!-- Transacties Container -->
+    <div class="transactions-container" id="transactionsContainer">
+        <!-- Transacties worden hier dynamisch ingevoegd -->
+    </div>
+    <script src="Trans.js"></script>
+    <footer class="footer">
+        <div class="footer-item">
+            <a href="index.html">
+                <div class="icon">
+                    <img src="home.png" alt="Home" height="35px" width="35px">
+                </div>
+                <p>Home</p>
+            </a>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="zelf regelen.jpg" alt="" height="40px" width="40px"></div>
+            <p>zelf regelen</p>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="telefoon.png" alt="" height="40px" width="40px"></div>
+            <p>Contact</p>
+        </div>
+    </footer>
+    
+    </body>
+</html>
