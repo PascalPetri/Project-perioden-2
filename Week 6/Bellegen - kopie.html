@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overboeken</title>
+    <link rel="stylesheet" href="bellegen.css">
+</head>
+<body>
+    <header class="header">
+        
+        <h1>Beleggen</h1>
+        <div class="nav-buttons">
+            <button id="overboekenButton">Beleggingen</button>
+            <button>Overboek</button>
+        </div>
+        
+        <div class="icons">
+            <div><img src="qrv2.png" alt="" height="40px" width="40px"></div>
+            <div><img src="tandwiel.png" alt="" height="40px" width="40px"></div>
+        </div>
+    </header>
+    <br><br>
+    <div class="container">
+        <h1>Beleggingen</h1>
+        <p id="saldo">Beschikbaar saldo: €1000.00</p>
+    <label for="fromWallet">Kies een categorie:</label>
+    <select id="fromWallet">
+        <option value="aandelen">Aandelen</option>
+        <option value="crypto">Crypto</option>
+    </select>
+    <label for="toWallet">Kies een product:</label>
+    <select id="toWallet"></select>
+    <p id="price">Huidige prijs: €100.00</p>
+    <p id="inPossession">In bezit: 0 eenheden</p>
+    <label for="amount">Bedrag:</label>
+    <input type="number" id="amount" placeholder="Voer een bedrag in">
+    <button onclick="updateBalanceAndPortfolio('buy')">Kopen</button>
+    <button onclick="updateBalanceAndPortfolio('sell')">Verkopen</button>
+    <p class="investment-info" id="investmentInfo"></p>
+    </div>
+    <footer class="footer">
+        <div class="footer-item">
+            <a href="index.html">
+                <div class="icon">
+                    <img src="home.png" alt="Home" height="35px" width="35px">
+                </div>
+                <p>Home</p>
+            </a>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="zelf regelen.jpg" alt="" height="40px" width="40px"></div>
+            <p>zelf regelen</p>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="telefoon.png" alt="" height="40px" width="40px"></div>
+            <p>Contact</p>
+        </div>
+    </footer>
+    <script src="beleggen.js"></script>
+</body>
+</html>
