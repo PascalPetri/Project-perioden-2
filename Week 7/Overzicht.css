@@ -1,0 +1,280 @@
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('bank_background.png'); /* Add your PNG image here */
+    background-size: cover; /* Ensure the background image covers the entire screen */
+    background-position: center; /* Center the image */
+    background-attachment: fixed; /* Keep the background fixed while scrolling */
+}
+
+/* Header-styling */
+.header {
+    background-color: #f4f7f3; /* Lichte groene achtergrondkleur */
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0 0 20px 20px; /* Alleen de onderste hoeken rond maken */
+}
+.header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #215d31; /* Donkergroene kleur */
+}
+
+/* Navigatie knoppen */
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-buttons button {
+    background-color: #215d31; /* Donkergroene achtergrondkleur */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.nav-buttons button:hover {
+    background-color: #183f23; /* Iets donkerder groen bij hover */
+}
+
+/* Icon-styling */
+.icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icons div {
+    background-color: rgb(255, 255, 255); /* Donkergroene kleur */
+    width: 40px;
+    height: 40px;
+}
+
+.section {
+    border: 2px solid #ccc;
+    border-radius: 15px; /* Maakt de hoeken rond */
+    padding: 13px;
+    width: 600px;
+    margin: 20px auto; /* Houdt de marge aan de zijkanten gecentreerd */
+    margin-top: -10px; /* Verplaatst de sectie iets naar boven */
+    background-color: #f9f9f9; /* Achtergrondkleur */
+}
+
+.section h2 {
+    margin-top: 0;
+}
+.section hr {
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+.footer {
+    background-color: white; /* Witte achtergrondkleur */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0; /* Ruimte in de footer */
+    border-radius: 20px 20px 0 0; /* Alleen de bovenste hoeken afronden */
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.2); /* Schaduw boven de footer */
+    bottom: 0; /* Plaats de footer aan de onderkant van het scherm */
+    left: 0; /* Zorg ervoor dat de footer aan de linkerkant begint */
+    width: 100%; /* Zorg ervoor dat de footer de volledige breedte gebruikt */
+    max-width: 1600px; /* Maximale breedte voor brede schermen */
+    margin: 0 auto; /* Centreer de footer horizontaal */
+}
+
+/* Footer item */
+.footer-item {
+    text-align: center;
+}
+
+.footer-item .icon {
+    background-color: #f9fcf8; /* Groene vierkante icon */
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 10px;
+    border-radius: 5px; /* Iets afgeronde hoeken voor de icon */
+}
+
+.footer-item p {
+    margin: 0;
+    font-size: 1rem;
+    color: #000; /* Zwarte tekst */
+}
+
+.dashboard-container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    font-size: 16px;
+}
+
+.dashboard {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section2 {
+    margin-bottom: 20px;
+}
+
+.arrow {
+    font-size: 1.5em;
+    color: darkgreen;
+    cursor: pointer;
+    margin-left: 20px; /* Ruimte tussen tekst en pijl */
+    transition: color 0.2s;
+    transform: translateY(40px); /* Verschuift de pijl 5px naar beneden */
+}
+
+.info {
+    color: #555;
+    font-size: 1.1em;
+}
+
+a {
+    text-decoration: none; /* Verwijdert de onderstreping van de link */
+    color: black; /* Verandert de tekstkleur naar zwart */
+}
+
+.container {
+    width: 600px;
+    background-color: #ffffff; /* Witte achtergrond */
+    border: 1px solid #ddd;
+    border-radius: 10px; /* Ronde hoeken */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtiele schaduw */
+    padding: 20px;
+    margin: 0 auto; /* Dit zorgt ervoor dat de container horizontaal wordt gecentreerd */
+    margin-bottom: 100px; /* Voeg ruimte toe tussen de container en de footer */
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px; /* Ruimte tussen de knoppen */
+}
+.form-buttons button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 14px;
+}
+
+.investment-info {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.crypto-container {
+    background-color: #f9f9f9;  /* Lichte achtergrondkleur */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Subtiele schaduw */
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  /* Kop */
+  .crypto-container h2 {
+    color: #00ff44;  /* Blauwe kleur voor de kop */
+    margin-bottom: 20px;
+  }
+  
+  /* Crypto Info Sectie */
+  .crypto-info {
+    margin-bottom: 20px;
+  }
+  
+  .crypto-item {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #96e78c;  /* Lichtblauwe achtergrond */
+    border-radius: 8px;
+  }
+  
+  .crypto-name {
+    font-weight: bold;
+  }
+  
+  .crypto-price {
+    font-size: 0.9rem;
+    color: #777;
+  }
+  
+  /* Crypto Selectie en Inputvelden */
+  .crypto-selection {
+    margin-bottom: 20px;
+  }
+  
+  .crypto-selection label {
+    display: block;
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .crypto-selection select,
+  .crypto-selection input {
+    padding: 10px;
+    width: 100%;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+  }
+  
+  /* Knoppen voor Kopen/Verkopen */
+  .crypto-buttons {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .crypto-buttons button {
+    background-color: #178b11;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 45%;
+  }
+  
+  .crypto-buttons button:hover {
+    background-color: #096e2c;  /* Donkerder blauw bij hover */
+  }
+  
+  /* Informatie Sectie */
+  .investment-info {
+    color: #555;
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+  

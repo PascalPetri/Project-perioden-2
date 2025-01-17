@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overzicht</title>
+    <link rel="stylesheet" href="Overzicht.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Overzicht</h1>
+        
+        <div class="icons">
+            <div><img src="qrv2.png" alt="" height="40px" width="40px"></div>
+            <div><img src="tandwiel.png" alt="" height="40px" width="40px"></div>
+        </div>
+    </header>
+    <br>
+    <div class="crypto-container">
+    <h2>Cryptocurrency Investeren</h2>
+<!-- Crypto Info Sectie -->
+<div class="crypto-info">
+    <div class="crypto-item">
+        <span class="crypto-name">Bitcoin:</span> <span id="bitcoinPrice">€0</span> <span class="crypto-price">(per eenheid)</span>
+        <span id="bitcoinBought"></span>
+    </div>
+    <div class="crypto-item">
+        <span class="crypto-name">Ethereum:</span> <span id="ethereumPrice">€0</span> <span class="crypto-price">(per eenheid)</span>
+        <span id="ethereumBought"></span>
+    </div>
+    <div class="crypto-item">
+        <span class="crypto-name">Litecoin:</span> <span id="litecoinPrice">€0</span> <span class="crypto-price">(per eenheid)</span>
+        <span id="litecoinBought"></span>
+    </div>
+</div>
+        <!-- Selectie en Input voor Bedrag -->
+        <div class="crypto-selection">
+            <label for="cryptoSelect">Kies een cryptovaluta:</label>
+            <select id="cryptoSelect">
+                <option value="bitcoin">Bitcoin</option>
+                <option value="ethereum">Ethereum</option>
+                <option value="litecoin">Litecoin</option>
+            </select>
+    
+            <label for="cryptoAmount">Bedrag (in €):</label>
+            <input type="number" id="cryptoAmount" placeholder="Voer een bedrag in">
+        </div>
+    
+        <!-- Knoppen voor Kopen/Verkopen -->
+        <div class="crypto-buttons">
+            <button onclick="buyCrypto()">Kopen</button>
+            <button onclick="sellCrypto()">Verkopen</button>
+        </div>
+    
+        <!-- Informatie over de investering -->
+        <p class="investment-info" id="investmentInfo"></p>
+    
+        <!-- Geïnvesteerd Bedrag Sectie -->
+        <p id="totalInvestment">Totaal Geïnvesteerd: €0.00</p>
+    </div>
+    <br><br>
+    
+    <footer class="footer">
+        <div class="footer-item">
+            <a href="index.html">
+                <div class="icon">
+                    <img src="home.png" alt="Home" height="35px" width="35px">
+                </div>
+                <p>Home</p>
+            </a>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="zelf regelen.jpg" alt="" height="40px" width="40px"></div>
+            <p>Overzicht</p>
+        </div>
+        <div class="footer-item">
+            <div class="icon"><img src="telefoon.png" alt="" height="40px" width="40px"></div>
+            <p>Contact</p>
+        </div>
+    </footer>
+    <script src="Overzicht.js"></script>
+    </body>
+</html>
